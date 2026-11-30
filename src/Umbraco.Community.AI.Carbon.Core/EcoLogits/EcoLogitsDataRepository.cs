@@ -48,7 +48,7 @@ internal sealed class EcoLogitsDataRepository : IEcoLogitsDataRepository
     }
 
     /// <inheritdoc />
-    public string DataVersion => "0.11.3";
+    public string DataVersion => "0.12.0";
 
     /// <summary>Gets the repository over the embedded EcoLogits data (parsed once).</summary>
     /// <returns>The shared repository instance.</returns>
